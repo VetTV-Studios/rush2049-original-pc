@@ -8,7 +8,7 @@ inline void updates_page(Store& config){
     auto s=updater->snapshot();
     ImGui::Text("Installed version: %s",updater->installed.c_str());
     ImGui::Text("Edition: %s libultraship | Windows x64 | Experimental",updater->edition.c_str());
-    ImGui::TextWrapped("Release source: github.com/RemakerGamee/rush2049-original-pc");
+    ImGui::TextWrapped("Release source: github.com/VetTV-Studios/rush2049-original-pc");
     bool automatic=config.update_auto_check;
     if(ImGui::Checkbox("Check for updates when Rush starts",&automatic)){
         const bool previous=config.update_auto_check;config.update_auto_check=automatic;

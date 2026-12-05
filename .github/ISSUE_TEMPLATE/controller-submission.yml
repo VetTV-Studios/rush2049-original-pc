@@ -2,7 +2,7 @@ name: Controller mapping submission
 description: Send an unlisted controller name and input mappings for review.
 title: "[Controller submission] "
 assignees:
-  - RemakerGamee
+  - Vet-TV
 body:
   - type: markdown
     attributes:

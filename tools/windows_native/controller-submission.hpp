@@ -3,7 +3,7 @@
 #include "input_remap.hpp"
 #include "config/Config.h"
 namespace rush::options {
-inline constexpr const char* controller_review_url="https://github.com/RemakerGamee/rush2049-original-pc/issues/new?template=controller-submission.yml";
+inline constexpr const char* controller_review_url="https://github.com/VetTV-Studios/rush2049-original-pc/issues/new?template=controller-submission.yml";
 struct ReviewRequest {rush::input::Profile profile;rush::input::DeviceInfo device;};
 inline nlohmann::json controller_submission(const ReviewRequest& request){
     using namespace rush::input;
