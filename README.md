@@ -1,6 +1,11 @@
 # San Francisco Rush 2049 PC Port — Windows Downloads, Original and Remaster
 
-**Website:** [RetroRemakes](https://retroremakes.decentrice4.chatgpt.site/)
+> **VetTV-Studios fork:** This repository is a VetTV-Studios fork of
+> [RemakerGamee/rush2049-original-pc](https://github.com/RemakerGamee/rush2049-original-pc) (GPL-3.0; see
+> COPYING and THIRD-PARTY-NOTICES.md). Original port by RemakerGamee and contributors. Builds from this
+> fork check **this** repository for updates. The ready-to-play download links below still point to the
+> upstream releases until this fork publishes its own; do not treat upstream installers as VetTV-Studios
+> builds. Upstream project website: [RetroRemakes](https://retroremakes.decentrice4.chatgpt.site/)
 
 Play **San Francisco Rush 2049 for Nintendo 64 on Windows PC** with ready-to-install EXE downloads, controller remapping, display settings and optional remastered textures. This unofficial, experimental N64 PC port offers both the original SDL2/RT64 release and a newer release with Dear ImGui settings and the libultraship Config component. Both use the RT64 Vulkan renderer.
 
@@ -57,7 +62,7 @@ The maintainer explicitly authorized publication of this exact tested Remastered
 
 Choose **Controllers → Add device → Unlisted**, enter the controller's name and type, select the connected device, map inputs beside Keyboard, then save and test. **Submit mapping for review** previews the chosen profile and opens the GitHub submission form; finish posting there. A local JSON copy is retained. ROMs, saves, device serials and other profiles are excluded.
 
-[Controller review area](https://github.com/RemakerGamee/rush2049-original-pc/tree/main/controller-review). Profiles require maintainer approval and explicit preset integration before becoming distributed defaults; submissions never auto-install.
+[Controller review area](https://github.com/VetTV-Studios/rush2049-original-pc/tree/main/controller-review). Profiles require maintainer approval and explicit preset integration before becoming distributed defaults; submissions never auto-install.
 
 ## Status and source
 

@@ -8,8 +8,8 @@
 #include <cctype>
 namespace rush::updates {
 using Json=nlohmann::json;
-inline constexpr char repository[]="RemakerGamee/rush2049-original-pc";
-inline constexpr char api[]="https://api.github.com/repos/RemakerGamee/rush2049-original-pc/releases?per_page=100";
+inline constexpr char repository[]="VetTV-Studios/rush2049-original-pc";
+inline constexpr char api[]="https://api.github.com/repos/VetTV-Studios/rush2049-original-pc/releases?per_page=100";
 inline constexpr auto discord=rush::release::discord;
 inline constexpr auto email=rush::release::email;
 inline std::array<unsigned,3> version(std::string s){

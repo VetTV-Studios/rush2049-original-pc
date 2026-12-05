@@ -1,14 +1,14 @@
 # Controller Submissions
 
-Submit a controller name, its controller type, and the input mapping created in Rush. Submissions remain separate from the game's approved controller defaults until RemakerGamee reviews them.
+Submit a controller name, its controller type, and the input mapping created in Rush. Submissions remain separate from the game's approved controller defaults until a VetTV-Studios maintainer reviews them.
 
-[Submit a controller mapping](https://github.com/RemakerGamee/rush2049-original-pc/issues/new?template=controller-submission.yml)
+[Submit a controller mapping](https://github.com/VetTV-Studios/rush2049-original-pc/issues/new?template=controller-submission.yml)
 
 | Review area | Open it |
 | --- | --- |
-| Pending | [Mappings awaiting review](https://github.com/RemakerGamee/rush2049-original-pc/issues?q=is%3Aissue%20is%3Aopen%20%22%5BController%20submission%5D%22%20in%3Atitle) |
-| Approved | [Approved reviews](https://github.com/RemakerGamee/rush2049-original-pc/issues?q=is%3Aissue%20%22%5BController%20approved%5D%22%20in%3Atitle) |
-| Declined | [Declined reviews](https://github.com/RemakerGamee/rush2049-original-pc/issues?q=is%3Aissue%20%22%5BController%20declined%5D%22%20in%3Atitle) |
+| Pending | [Mappings awaiting review](https://github.com/VetTV-Studios/rush2049-original-pc/issues?q=is%3Aissue%20is%3Aopen%20%22%5BController%20submission%5D%22%20in%3Atitle) |
+| Approved | [Approved reviews](https://github.com/VetTV-Studios/rush2049-original-pc/issues?q=is%3Aissue%20%22%5BController%20approved%5D%22%20in%3Atitle) |
+| Declined | [Declined reviews](https://github.com/VetTV-Studios/rush2049-original-pc/issues?q=is%3Aissue%20%22%5BController%20declined%5D%22%20in%3Atitle) |
 
 ## Submit from Rush
 
@@ -21,7 +21,7 @@ The public submission contains the chosen controller's name, type, SDL device id
 
 ## Review and decide
 
-New form submissions are assigned to **RemakerGamee**. GitHub notifications link to each review; email delivery follows the reviewer's existing GitHub notification preferences.
+New form submissions are assigned to **Vet-TV**. GitHub notifications link to each review; email delivery follows the reviewer's existing GitHub notification preferences.
 
 For approval, verify the declared controller type against the input backend, validate the mapping against the device capabilities, and check the contributor's test notes. Rename the issue to **[Controller approved] Name**, record the decision, and close it as completed. Add the reviewed mapping to the approved preset catalog in a separate reviewed code change before distributing it.
 
